@@ -10,7 +10,6 @@ burkeholland.simple-react-snippets
 cardinal90.multi-cursor-case-preserve
 christian-kohler.npm-intellisense
 christian-kohler.path-intellisense
-codder13.openspec
 cweijan.dbclient-jdbc
 davidanson.vscode-markdownlint
 dbaeumer.vscode-eslint
@@ -27,6 +26,7 @@ esbenp.prettier-vscode
 formulahendry.auto-close-tag
 formulahendry.auto-rename-tag
 formulahendry.code-runner
+fuzionix.devtool-plus
 github.vscode-pull-request-github
 google.google-antigravity
 grapecity.gc-excelviewer
@@ -65,9 +65,7 @@ oracle.sql-developer
 pflannery.vscode-versionlens
 pkief.material-icon-theme
 pmneo.tsimporter
-postman.postman-for-vscode
 pranaygp.vscode-css-peek
-rangav.vscode-thunder-client
 redhat.vscode-yaml
 ritwickdey.liveserver
 rvest.vs-code-prettier-eslint
